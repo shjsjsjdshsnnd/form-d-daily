@@ -4,6 +4,8 @@ Every business day this repository lists the US companies that just filed a **SE
 
 **Site:** https://shjsjsjdshsnnd.github.io/form-d-daily/ (daily lists, plus pages by state and by industry, covering the last 30 filing days)
 
+**Totals per state and industry:** [summary.csv](https://shjsjsjdshsnnd.github.io/form-d-daily/summary.csv), rebuilt each business day.
+
 ## Get the filings as data
 
 The pages show the largest raises. To get every filing as JSON or CSV, use the [SEC Form D Funding Feed](https://apify.com/predictable_foothold/sec-form-d-funding-feed?utm_source=github&utm_medium=readme) on Apify. It adds executives and directors, exemptions, minimum investment and revenue range, and you can:
