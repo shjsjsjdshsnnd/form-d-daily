@@ -1,71 +1,892 @@
 [
  {
-  "accessionNumber": "0000914062-26-000063",
-  "filedDate": "2026-12-23",
-  "issuerName": "1881 Primary Bridge, LLC",
-  "city": "ATLANTA",
-  "state": "GA",
-  "industryGroup": "Other",
+  "accessionNumber": "0002167688-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Aevum Heritage, LLC",
+  "city": "PHOENIX",
+  "state": "AZ",
+  "industryGroup": "Business Services",
   "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-10",
-  "totalOfferingAmount": 850000.0,
+  "dateOfFirstSale": "2026-12-17",
+  "totalOfferingAmount": 1100000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 228638.0,
-  "investorCount": 6.0,
+  "totalAmountSold": 1100000.0,
+  "investorCount": 4.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171076/000091406226000063/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167688/000216768826000001/"
  },
  {
-  "accessionNumber": "0002171927-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "608 Azalea, LLC",
-  "city": "PROSPER",
+  "accessionNumber": "0001889328-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Amano Technologies, Inc.",
+  "city": "Provo",
+  "state": "UT",
+  "industryGroup": "Computers",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-09",
+  "totalOfferingAmount": 500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 500000.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1889328/000188932826000001/"
+ },
+ {
+  "accessionNumber": "0002171734-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Annie & Annie, Inc.",
+  "city": "NEW YORK",
+  "state": "NY",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-11-23",
+  "totalOfferingAmount": 40000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 40000.0,
+  "investorCount": 2.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171734/000217173426000001/"
+ },
+ {
+  "accessionNumber": "0002172070-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Atlas Machina Inc.",
+  "city": "SAN FRANCISCO",
+  "state": "CA",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2025",
+  "dateOfFirstSale": "2026-12-11",
+  "totalOfferingAmount": 500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 150000.0,
+  "investorCount": 5.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/"
+ },
+ {
+  "accessionNumber": "0002171933-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Ayelet Labs LLC",
+  "city": "CARROLLTON",
   "state": "TX",
-  "industryGroup": "Residential",
+  "industryGroup": "Other Technology",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2023",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 100000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171933/000217193326000001/"
+ },
+ {
+  "accessionNumber": "0002172050-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "B7 Golf Club LLC",
+  "city": "DENVER",
+  "state": "CO",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-12",
+  "totalOfferingAmount": 2000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 200000.0,
+  "investorCount": 4.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172050/000217205026000001/"
+ },
+ {
+  "accessionNumber": "0002172051-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "B7 OTC Feeder 1 LLC",
+  "city": "DENVER",
+  "state": "CO",
+  "industryGroup": "Other Real Estate",
   "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
   "dateOfFirstSale": null,
+  "totalOfferingAmount": 5000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b",
+   "3C",
+   "3C.1"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172051/000217205126000001/"
+ },
+ {
+  "accessionNumber": "0002171660-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "BIG 1401 NY REIT LLC",
+  "city": "Charlotte",
+  "state": "NC",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2025",
+  "dateOfFirstSale": "2026-12-18",
+  "totalOfferingAmount": 125000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 79000.0,
+  "investorCount": 79.0,
+  "federalExemptions": [
+   "06b",
+   "3C.7",
+   "3C"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171660/000217166026000002/"
+ },
+ {
+  "accessionNumber": "0002005909-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "BIGHORN HAWTHORNE LLC",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2023",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2005909/000200590926000003/"
+ },
+ {
+  "accessionNumber": "0002006059-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "BIGHORN MA REIT LLC",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2023",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2006059/000200605926000003/"
+ },
+ {
+  "accessionNumber": "0002172054-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Baldwin Estates Investors 168, LLC",
+  "city": "LEHI",
+  "state": "UT",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-16",
   "totalOfferingAmount": 4000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 4000000.0,
+  "investorCount": 52.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172054/000217205426000001/"
+ },
+ {
+  "accessionNumber": "0002171937-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Bedrock Energy Access Fund I LP",
+  "city": "WACCABUC",
+  "state": "NY",
+  "industryGroup": "Investing",
+  "entityType": "Limited Partnership",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-09",
+  "totalOfferingAmount": 40000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 150000.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171937/000217193726000001/"
+ },
+ {
+  "accessionNumber": "0002170219-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "BigHorn 2-A Parallel REIT LLC",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170219/000217021926000001/"
+ },
+ {
+  "accessionNumber": "0002104988-26-000004",
+  "filedDate": "2026-12-28",
+  "issuerName": "Bighorn 2-A REIT LLC",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2025",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2104988/000210498826000004/"
+ },
+ {
+  "accessionNumber": "0002171932-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "BlackCat Bio, Inc.",
+  "city": "SAN MATEO",
+  "state": "CA",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2025",
+  "dateOfFirstSale": "2026-12-18",
+  "totalOfferingAmount": 1750000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 1750000.0,
+  "investorCount": 4.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171932/000217193226000001/"
+ },
+ {
+  "accessionNumber": "0002009106-26-000008",
+  "filedDate": "2026-12-28",
+  "issuerName": "Blackburne & Sons Realty Capital Corp",
+  "city": "SACRAMENTO",
+  "state": "CA",
+  "industryGroup": "Commercial",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-10-30",
+  "totalOfferingAmount": 575000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 575000.0,
+  "investorCount": 26.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2009106/000200910626000008/"
+ },
+ {
+  "accessionNumber": "0002172057-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Blue Earth Systems, Inc.",
+  "city": "Alexandria",
+  "state": "VA",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-11",
+  "totalOfferingAmount": 16249993.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 16249993.0,
+  "investorCount": 8.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172057/000217205726000001/"
+ },
+ {
+  "accessionNumber": "0002172235-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "C5R Corp.",
+  "city": "SAN FRANCISCO",
+  "state": "CA",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-09",
+  "totalOfferingAmount": 58000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 55997479.0,
+  "investorCount": 71.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172235/000217223526000002/"
+ },
+ {
+  "accessionNumber": "0002171697-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "CRYSTRON TECHNOLOGIES INC.",
+  "city": "CHESTERBROOK",
+  "state": "PA",
+  "industryGroup": "Manufacturing",
+  "entityType": "Corporation",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2026-10-08",
+  "totalOfferingAmount": 500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 500000.0,
+  "investorCount": 3.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171697/000217169726000001/"
+ },
+ {
+  "accessionNumber": "0002171746-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Chomp Gums LLC",
+  "city": "WILMINGTON",
+  "state": "NC",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2025",
+  "dateOfFirstSale": "2026-12-18",
+  "totalOfferingAmount": 2000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 100000.0,
+  "investorCount": 2.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171746/000217174626000001/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
   "offeringIndefinite": false,
   "totalAmountSold": 0.0,
   "investorCount": 0.0,
   "federalExemptions": [
    "06c"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171927/000217192726000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000001/"
  },
  {
-  "accessionNumber": "0002149240-26-000002",
-  "filedDate": "2026-12-23",
-  "issuerName": "Anvil Talent Holdings, Inc.",
-  "city": "BROOKLYN",
-  "state": "NY",
-  "industryGroup": "Other",
-  "entityType": "Corporation",
+  "accessionNumber": "0002172040-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 500000.0,
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 500000.0,
-  "investorCount": 2.0,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000002/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000003/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000004",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000004/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000005/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000006",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 2500000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000006/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000007",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 5800000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000007/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000008",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 8400000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000008/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000009",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 9000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000009/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000010",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 20304975000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000010/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000011",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 25000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000011/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000012",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 45000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000012/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000013",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 58000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000013/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000014",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 2500000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000014/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000015",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 250000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000015/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000016",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 500000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000016/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000017",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 999000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000017/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000018",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 999000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000018/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000019",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 999000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000019/"
+ },
+ {
+  "accessionNumber": "0002172040-26-000020",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Consulting LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 999000000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000020/"
+ },
+ {
+  "accessionNumber": "0002172037-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Holding LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172037/000217203726000001/"
+ },
+ {
+  "accessionNumber": "0002172037-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Holding LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172037/000217203726000002/"
+ },
+ {
+  "accessionNumber": "0002172037-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Holding LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172037/000217203726000003/"
+ },
+ {
+  "accessionNumber": "0002172037-26-000004",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Holding LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 501000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172037/000217203726000004/"
+ },
+ {
+  "accessionNumber": "0002172037-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "Clear Vision Holding LLC 1",
+  "city": "ATLANTA",
+  "state": "GA",
+  "industryGroup": "Other Real Estate",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 2500000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172037/000217203726000005/"
+ },
+ {
+  "accessionNumber": "0002014393-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "CodeRabbit Inc.",
+  "city": "SAN FRANCISCO",
+  "state": "CA",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2023",
+  "dateOfFirstSale": "2026-12-16",
+  "totalOfferingAmount": 59999964.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 53269947.0,
+  "investorCount": 19.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2149240/000214924026000002/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2014393/000201439326000005/"
  },
  {
-  "accessionNumber": "0002170480-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "Avythera Capital Inc",
-  "city": "DENVER",
+  "accessionNumber": "0002171819-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "Coinizo AI Commodity & Digital Markets Inc",
+  "city": "COLORADO SPRINGS",
   "state": "CO",
   "industryGroup": "Investing",
   "entityType": "Limited Liability Company",
   "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-23",
+  "dateOfFirstSale": "2026-12-28",
   "totalOfferingAmount": 100000000.0,
   "offeringIndefinite": false,
   "totalAmountSold": 0.0,
@@ -73,1855 +894,1023 @@
   "federalExemptions": [
    "06c"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170480/000217048026000003/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171819/000217181926000002/"
  },
  {
-  "accessionNumber": "0002169115-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "BBs Broome Street LLC",
-  "city": "DEMAREST",
-  "state": "NJ",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-08-05",
-  "totalOfferingAmount": 750000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 137500.0,
-  "investorCount": 7.0,
-  "federalExemptions": [
-   "06b",
-   "4a5"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169115/000216911526000001/"
- },
- {
-  "accessionNumber": "0002171696-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Banner Etiwan Investor, LLC",
-  "city": "CHARLOTTE",
+  "accessionNumber": "0001906204-26-000004",
+  "filedDate": "2026-12-28",
+  "issuerName": "Cycle Labs, Inc.",
+  "city": "Fleetwood",
   "state": "NC",
-  "industryGroup": "Residential",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 1375000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 1375000.0,
-  "investorCount": 5.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171696/000217169626000001/"
- },
- {
-  "accessionNumber": "0001824142-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Basking Biosciences, Inc.",
-  "city": "Cary",
-  "state": "NC",
-  "industryGroup": "Biotechnology",
+  "industryGroup": "Other Technology",
   "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 25000000.0,
+  "yearOfInc": "2021",
+  "dateOfFirstSale": "2026-09-28",
+  "totalOfferingAmount": 1300000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 15782121.0,
-  "investorCount": 9.0,
+  "totalAmountSold": 1300000.0,
+  "investorCount": 6.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1824142/000182414226000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1906204/000190620426000004/"
  },
  {
-  "accessionNumber": "0001770882-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "Bert Thin Films, Inc.",
-  "city": "LOUISVILLE",
-  "state": "KY",
-  "industryGroup": "Manufacturing",
-  "entityType": "Corporation",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 600000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 498210.0,
-  "investorCount": 32.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1770882/000177088226000003/"
- },
- {
-  "accessionNumber": "0002171684-26-000007",
-  "filedDate": "2026-12-23",
-  "issuerName": "BindNow PF Holdco LLC",
-  "city": "West Palm Beach",
-  "state": "FL",
-  "industryGroup": "Other Banking and Financial Services",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-04",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 1550000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171684/000217168426000007/"
- },
- {
-  "accessionNumber": "0002167580-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "BluePond Ai, Inc.",
-  "city": "BERNARDS",
-  "state": "NJ",
-  "industryGroup": "Business Services",
-  "entityType": "Corporation",
-  "yearOfInc": "2023",
-  "dateOfFirstSale": "2024-02-05",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 8150000.0,
-  "investorCount": 16.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167580/000216758026000001/"
- },
- {
-  "accessionNumber": "0002171764-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Buddy's Holdings LLC",
-  "city": "LAKE OZARK",
-  "state": "MO",
-  "industryGroup": "Lodging and Conventions",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2022",
-  "dateOfFirstSale": null,
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 0.0,
-  "investorCount": 0.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171764/000217176426000001/"
- },
- {
-  "accessionNumber": "0000847538-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "CHESAPEAKE FINANCIAL SHARES INC",
-  "city": "KILMARNOCK",
-  "state": "VA",
-  "industryGroup": "Commercial Banking",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 25000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 25000000.0,
-  "investorCount": 33.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/847538/000084753826000003/"
- },
- {
-  "accessionNumber": "0002165689-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "CIPHER IX a Series of Opulentia Ventures X LLC",
-  "city": "FAIRFAX",
-  "state": "VA",
-  "industryGroup": "Investing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 4000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 4000000.0,
-  "investorCount": 42.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2165689/000216568926000003/"
- },
- {
-  "accessionNumber": "0002171747-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "CW Regent Street QOF, LLC",
-  "city": "CENTERVILLE",
-  "state": "UT",
-  "industryGroup": "Other Real Estate",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2026-12-16",
-  "totalOfferingAmount": 600000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 500000.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06c"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171747/000217174726000001/"
- },
- {
-  "accessionNumber": "0002169851-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Capeton NC Fund, LP",
-  "city": "ORLANDO",
-  "state": "FL",
-  "industryGroup": "Commercial",
-  "entityType": "Limited Partnership",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-09-17",
-  "totalOfferingAmount": 32000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 3200000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06c",
-   "3C",
-   "3C.1"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169851/000216985126000001/"
- },
- {
-  "accessionNumber": "0002169842-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Casira Solutions, Inc.",
-  "city": "FORT WORTH",
+  "accessionNumber": "0002171934-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "DAD UNIT, INC.",
+  "city": "PROSPER",
   "state": "TX",
-  "industryGroup": "Residential",
-  "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-09",
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 85000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06c"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169842/000216984226000001/"
- },
- {
-  "accessionNumber": "0002057524-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "CleanHaus, Inc.",
-  "city": "PORTLAND",
-  "state": "OR",
-  "industryGroup": "Other Technology",
+  "industryGroup": "Other",
   "entityType": "Corporation",
   "yearOfInc": "2024",
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 350000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 200000.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2057524/000205752426000004/"
- },
- {
-  "accessionNumber": "0002171800-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Cole West Development, LLC",
-  "city": "CENTERVILLE",
-  "state": "UT",
-  "industryGroup": "Other Real Estate",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-15",
-  "totalOfferingAmount": 400000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 400000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06c"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171800/000217180026000001/"
- },
- {
-  "accessionNumber": "0002149215-26-000002",
-  "filedDate": "2026-12-23",
-  "issuerName": "Concord Holdings SPV I, LLC",
-  "city": "BROOKLYN",
-  "state": "NY",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 310348.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 310348.0,
-  "investorCount": 8.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2149215/000214921526000002/"
- },
- {
-  "accessionNumber": "0002170767-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "Condra, Inc",
-  "city": "WEXFORD",
-  "state": "PA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": null,
-  "totalOfferingAmount": 675000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 0.0,
-  "investorCount": 0.0,
-  "federalExemptions": [
-   "06c"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170767/000217076726000004/"
- },
- {
-  "accessionNumber": "0002029079-26-000002",
-  "filedDate": "2026-12-23",
-  "issuerName": "Continuity Biosciences, LLC",
-  "city": "BRADENTON",
-  "state": "FL",
-  "industryGroup": "Biotechnology",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2023",
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 25000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 12126146.0,
-  "investorCount": 16.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2029079/000202907926000002/"
- },
- {
-  "accessionNumber": "0002057250-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "Cowrie Pro, Inc.",
-  "city": "CHEYENNE",
-  "state": "WY",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2025-12-19",
-  "totalOfferingAmount": 2000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 2000000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2057250/000205725026000003/"
- },
- {
-  "accessionNumber": "0002171406-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Crow Holdings Real Estate Credit, Inc.",
-  "city": "Dallas",
-  "state": "TX",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 125000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 39000.0,
-  "investorCount": 39.0,
-  "federalExemptions": [
-   "06b",
-   "3C.7",
-   "3C"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171406/000217140626000001/"
- },
- {
-  "accessionNumber": "0002171407-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Crow Holdings Realty Partners XI, Inc.",
-  "city": "Dallas",
-  "state": "TX",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 125000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 39000.0,
-  "investorCount": 39.0,
-  "federalExemptions": [
-   "06b",
-   "3C.7",
-   "3C"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171407/000217140726000001/"
- },
- {
-  "accessionNumber": "0002170451-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Cuanto AI Inc",
-  "city": "WILMINGTON",
-  "state": "DE",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-11-24",
-  "totalOfferingAmount": 600000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 600000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170451/000217045126000001/"
- },
- {
-  "accessionNumber": "0002171599-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Drop Shot Divas LLC",
-  "city": "DENVER",
-  "state": "CO",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 350000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 175000.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171599/000217159926000001/"
- },
- {
-  "accessionNumber": "0002170493-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "ENGINE LABS INC",
-  "city": "SCOTTSDALE",
-  "state": "AZ",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 100000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 100000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170493/000217049326000001/"
- },
- {
-  "accessionNumber": "0002171694-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "EVPWR Bplus LLC",
-  "city": "SCOTTSDALE",
-  "state": "AZ",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-01-31",
-  "totalOfferingAmount": 6930000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 6930000.0,
-  "investorCount": 31.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171694/000217169426000001/"
- },
- {
-  "accessionNumber": "0001230252-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "ExaGrid Systems, Inc.",
-  "city": "Marlborough",
-  "state": "MA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": null,
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 0.0,
-  "investorCount": 0.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1230252/000123025226000004/"
- },
- {
-  "accessionNumber": "0002166870-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Flipside 37, LLC",
-  "city": "ATLANTA",
-  "state": "GA",
-  "industryGroup": "Other Real Estate",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-20",
-  "totalOfferingAmount": 2744260.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 2350000.0,
-  "investorCount": 9.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166870/000216687026000001/"
- },
- {
-  "accessionNumber": "0002171993-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Go Vitalize Inc.",
-  "city": "New York",
-  "state": "NY",
-  "industryGroup": "Other Health Care",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
+  "dateOfFirstSale": "2026-12-01",
   "totalOfferingAmount": 1500000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 300000.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/"
- },
- {
-  "accessionNumber": "0001479577-26-000009",
-  "filedDate": "2026-12-23",
-  "issuerName": "HIG Holdings, LLC",
-  "city": "FORT WORTH",
-  "state": "TX",
-  "industryGroup": "Insurance",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 246104744.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 246104744.0,
-  "investorCount": 394.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1479577/000147957726000009/"
- },
- {
-  "accessionNumber": "0002171251-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Hadden Cybernetics Inc.",
-  "city": "EVERETT",
-  "state": "WA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 250000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 5000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171251/000217125126000001/"
- },
- {
-  "accessionNumber": "0002171456-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Healthcare Automation Services Inc.",
-  "city": "PHOENIXVILLE",
-  "state": "PA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 4025000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 2524997.0,
+  "totalAmountSold": 200000.0,
   "investorCount": 2.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171456/000217145626000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171934/000217193426000001/"
  },
  {
-  "accessionNumber": "0002079929-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "Hedy Cyber, Inc.",
-  "city": "Southern Pines",
-  "state": "NC",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2026-12-07",
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 500000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2079929/000207992926000003/"
- },
- {
-  "accessionNumber": "0002172039-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Henosis Technologies LLC",
-  "city": "GRAND PRAIRIE",
-  "state": "TX",
-  "industryGroup": "Other Technology",
+  "accessionNumber": "0002006253-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "DCO CAROLINE DEVELOPMENT LLC",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
   "entityType": "Limited Liability Company",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 175000.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/"
- },
- {
-  "accessionNumber": "0002129401-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "HyperLight Corp",
-  "city": "CAMBRIDGE",
-  "state": "MA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
   "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-15",
-  "totalOfferingAmount": 69999964.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 54999982.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2129401/000212940126000001/"
- },
- {
-  "accessionNumber": "0002086972-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "HyperSpectral Corp.",
-  "city": "ALEXANDRIA",
-  "state": "VA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2022",
   "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 12000000.0,
+  "totalOfferingAmount": 62500.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 3152099.0,
-  "investorCount": 8.0,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2086972/000208697226000003/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2006253/000200625326000003/"
  },
  {
-  "accessionNumber": "0002171751-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Imagen Wilmot Support Services, LLC",
-  "city": "SCOTTSDALE",
-  "state": "AZ",
-  "industryGroup": "Other Health Care",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-18",
-  "totalOfferingAmount": 593771.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 593771.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1819319/000217175126000001/"
- },
- {
-  "accessionNumber": "0002171348-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Imagine Real Estate, LLC",
-  "city": "LAS VEGAS",
-  "state": "NV",
-  "industryGroup": "Investing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2026-12-09",
-  "totalOfferingAmount": 5000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 386400.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171348/000217134826000001/"
- },
- {
-  "accessionNumber": "0002088831-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "Kayak Therapeutics, Inc.",
-  "city": "AUSTIN",
-  "state": "TX",
-  "industryGroup": "Biotechnology",
+  "accessionNumber": "0001665443-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "DCO Realty, Inc.",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
   "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-15",
-  "totalOfferingAmount": 38671113.0,
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 37718113.0,
-  "investorCount": 143.0,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1665443/000166544326000003/"
  },
  {
-  "accessionNumber": "0002170934-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Key Ortho, Inc.",
-  "city": "CHELSEA",
-  "state": "NY",
+  "accessionNumber": "0002171945-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Dealegator, Inc.",
+  "city": "WEST PALM BEACH",
+  "state": "FL",
   "industryGroup": "Other Technology",
   "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-10",
-  "totalOfferingAmount": 300000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 300000.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170934/000217093426000001/"
- },
- {
-  "accessionNumber": "0001981358-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "LGP Associates IX-B LLC",
-  "city": "LOS ANGELES",
-  "state": "CA",
-  "industryGroup": "Investing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2023",
-  "dateOfFirstSale": null,
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 0.0,
-  "investorCount": 0.0,
-  "federalExemptions": [
-   "06b",
-   "3C",
-   "3C.7"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1981358/000198135826000004/"
- },
- {
-  "accessionNumber": "0002171552-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Leetsdale REIT LLC",
-  "city": "NEW YORK",
-  "state": "NY",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 125000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 125000.0,
-  "investorCount": 125.0,
-  "federalExemptions": [
-   "06b",
-   "3C",
-   "3C.7"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171552/000217155226000001/"
- },
- {
-  "accessionNumber": "0002171551-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "MIG REF II Blocker LLC",
-  "city": "NEW YORK",
-  "state": "NY",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 125000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 125000.0,
-  "investorCount": 125.0,
-  "federalExemptions": [
-   "06b",
-   "3C",
-   "3C.7"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171551/000217155126000001/"
- },
- {
-  "accessionNumber": "0002166556-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mainstay Financial Services Mortgage Fund IX, LLC",
-  "city": "AUBURNDALE",
-  "state": "FL",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2016-07-12",
-  "totalOfferingAmount": 12500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 10062000.0,
-  "investorCount": 112.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166556/000216655626000001/"
- },
- {
-  "accessionNumber": "0002166554-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mainstay Financial Services Mortgage Fund XII, LLC",
-  "city": "AUBURNDALE",
-  "state": "FL",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2023",
-  "dateOfFirstSale": "2024-01-08",
-  "totalOfferingAmount": 5000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 3455000.0,
-  "investorCount": 27.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166554/000216655426000001/"
- },
- {
-  "accessionNumber": "0002166552-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mainstay Healthcare - Daytona, LLC",
-  "city": "AUBURNDALE",
-  "state": "FL",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2022-04-25",
-  "totalOfferingAmount": 3000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 3000000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166552/000216655226000001/"
- },
- {
-  "accessionNumber": "0002166550-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mainstay Healthcare - Hopkins SC, LLC",
-  "city": "AUBURNDALE",
-  "state": "FL",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2019-05-09",
-  "totalOfferingAmount": 3202500.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 3202500.0,
-  "investorCount": 27.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166550/000216655026000001/"
- },
- {
-  "accessionNumber": "0002166553-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mainstay Healthcare Bridgewalk, LLC",
-  "city": "AUBURNDALE",
-  "state": "FL",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2021-08-13",
-  "totalOfferingAmount": 4800000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 4800000.0,
-  "investorCount": 26.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166553/000216655326000001/"
- },
- {
-  "accessionNumber": "0002166551-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mainstay Healthcare Fountain South, LLC",
-  "city": "AUBURNDALE",
-  "state": "FL",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2024-10-14",
-  "totalOfferingAmount": 2000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 2000000.0,
-  "investorCount": 12.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166551/000216655126000001/"
- },
- {
-  "accessionNumber": "0002169036-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Marcata Inc.",
-  "city": "ALEXANDRIA",
-  "state": "VA",
-  "industryGroup": "Business Services",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-22",
-  "totalOfferingAmount": 1000000.0,
+  "dateOfFirstSale": "2026-12-03",
+  "totalOfferingAmount": 50000.0,
   "offeringIndefinite": false,
   "totalAmountSold": 50000.0,
   "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169036/000216903626000001/"
- },
- {
-  "accessionNumber": "0002169830-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Marmalade Industries Inc.",
-  "city": "SAN FRANCISCO",
-  "state": "CA",
-  "industryGroup": "Manufacturing",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-07",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 45000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169830/000216983026000001/"
- },
- {
-  "accessionNumber": "0002169830-26-000002",
-  "filedDate": "2026-12-23",
-  "issuerName": "Marmalade Industries Inc.",
-  "city": "SAN FRANCISCO",
-  "state": "CA",
-  "industryGroup": "Manufacturing",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-16",
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 500000.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169830/000216983026000002/"
- },
- {
-  "accessionNumber": "0002077098-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "Mindsmith Learning, Inc.",
-  "city": "OREM",
-  "state": "UT",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2023",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 13100000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 11950000.0,
-  "investorCount": 9.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2077098/000207709826000004/"
- },
- {
-  "accessionNumber": "0002170408-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "NP Northland Investors LLC",
-  "city": "BLOOMFIELD HILLS",
-  "state": "MI",
-  "industryGroup": "Residential",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-10-27",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 2181525.0,
-  "investorCount": 71.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/"
- },
- {
-  "accessionNumber": "0002171369-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "NZE, LLC",
-  "city": "SCOTTSDALE",
-  "state": "AZ",
-  "industryGroup": "Manufacturing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2024",
-  "dateOfFirstSale": "2025-07-17",
-  "totalOfferingAmount": 3000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 2800000.0,
-  "investorCount": 17.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171369/000217136926000001/"
- },
- {
-  "accessionNumber": "0002169261-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Nightmare Success Productions, LLC",
-  "city": "Ballwin",
-  "state": "MO",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-10",
-  "totalOfferingAmount": 250000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 65000.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2169261/000216926126000001/"
- },
- {
-  "accessionNumber": "0002171066-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Northpark Indsutrial, LLC",
-  "city": "COLORADO SPRINGS",
-  "state": "CO",
-  "industryGroup": "Commercial",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-21",
-  "totalOfferingAmount": 1355000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 1355000.0,
-  "investorCount": 13.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171066/000217106626000001/"
- },
- {
-  "accessionNumber": "0000914062-26-000064",
-  "filedDate": "2026-12-23",
-  "issuerName": "OC Xcimer B Partners, LLC",
-  "city": "ALPHARETTA",
-  "state": "GA",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-11-24",
-  "totalOfferingAmount": 4000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 100000.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170210/000091406226000064/"
- },
- {
-  "accessionNumber": "0001766293-26-000005",
-  "filedDate": "2026-12-23",
-  "issuerName": "Ocient Inc.",
-  "city": "CHICAGO",
-  "state": "IL",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-09",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 0.0,
-  "investorCount": 5.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1766293/000176629326000005/"
- },
- {
-  "accessionNumber": "0002168171-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Orion Medical Solutions Corp",
-  "city": "Winchester",
-  "state": "CA",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 170000.0,
-  "investorCount": 2.0,
   "federalExemptions": [
    "04"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2168171/000216817126000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171945/000217194526000001/"
  },
  {
-  "accessionNumber": "0002164428-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "PD TRANSCEND EQUITY PARTNERS, LLC",
-  "city": "CALABASAS",
-  "state": "CA",
-  "industryGroup": "Investing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2025-12-15",
-  "totalOfferingAmount": 300000.0,
+  "accessionNumber": "0002170949-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Deployable Energy Ltd",
+  "city": "Houston",
+  "state": "TX",
+  "industryGroup": "Other Energy",
+  "entityType": "Corporation",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2026-12-10",
+  "totalOfferingAmount": 40117490.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 0.0,
-  "investorCount": 1.0,
+  "totalAmountSold": 40117490.0,
+  "investorCount": 60.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2164428/000216442826000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170949/000217094926000001/"
  },
  {
-  "accessionNumber": "0001455595-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "PLATO HOLDINGS INC",
-  "city": "St. Paul",
-  "state": "MN",
-  "industryGroup": "Other Banking and Financial Services",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-17",
+  "accessionNumber": "0002139068-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "ECM Fund 67 LLC",
+  "city": "SHERIDAN",
+  "state": "WY",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 27064046.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2139068/000213906826000001/"
+ },
+ {
+  "accessionNumber": "0002139069-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "ECM Fund 68 LLC",
+  "city": "SHERIDAN",
+  "state": "WY",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 27487274.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2139069/000213906926000001/"
+ },
+ {
+  "accessionNumber": "0002154949-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "ECM Fund 69 LLC",
+  "city": "SHERIDAN",
+  "state": "WY",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
   "totalOfferingAmount": 3000000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 203372.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1455595/000145559526000003/"
- },
- {
-  "accessionNumber": "0002171598-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "PRPM 2026-CRE1 REIT, LLC",
-  "city": "Scottsdale",
-  "state": "AZ",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-18",
-  "totalOfferingAmount": 125000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 39000.0,
-  "investorCount": 39.0,
-  "federalExemptions": [
-   "06b",
-   "3C.7",
-   "3C"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171598/000217159826000001/"
- },
- {
-  "accessionNumber": "0002171487-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Pauoa Way Investors, LLC",
-  "city": "SAN FRANCISCO",
-  "state": "CA",
-  "industryGroup": "Commercial",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 4550000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 4550000.0,
-  "investorCount": 22.0,
-  "federalExemptions": [
-   "06b",
-   "3C",
-   "3C.1"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171487/000217148726000001/"
- },
- {
-  "accessionNumber": "0002171488-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Pauoa Way JVCo, LLC",
-  "city": "SAN FRANCISCO",
-  "state": "CA",
-  "industryGroup": "Commercial",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 8454000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 8454000.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b",
-   "3C",
-   "3C.1"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171488/000217148826000001/"
- },
- {
-  "accessionNumber": "0002171384-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Point01 Biosciences Inc.",
-  "city": "HOUSTON",
-  "state": "TX",
-  "industryGroup": "Other Health Care",
-  "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-07-17",
-  "totalOfferingAmount": 230000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 230000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171384/000217138426000001/"
- },
- {
-  "accessionNumber": "0002105373-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "Proof of Act Co",
-  "city": "BROOKLYN",
-  "state": "NY",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 40000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2105373/000210537326000004/"
- },
- {
-  "accessionNumber": "0002163500-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Providence UPSHOT LLC",
-  "city": "NAPLES",
-  "state": "FL",
-  "industryGroup": "Other",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-17",
-  "totalOfferingAmount": 8500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 0.0,
-  "investorCount": 17.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2163500/000216350026000001/"
- },
- {
-  "accessionNumber": "0002168416-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "RCK Equity I, LLC",
-  "city": "LINCOLN",
-  "state": "NE",
-  "industryGroup": "Residential",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": null,
-  "totalOfferingAmount": 20000000.0,
-  "offeringIndefinite": false,
   "totalAmountSold": 0.0,
   "investorCount": 0.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2168416/000216841626000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2154949/000215494926000001/"
  },
  {
-  "accessionNumber": "0001792516-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "Recess Digital, Inc.",
-  "city": "LOS ANGELES",
-  "state": "CA",
+  "accessionNumber": "0001213900-26-132990",
+  "filedDate": "2026-12-28",
+  "issuerName": "EQUIDEFI LTD.",
+  "city": "FT LAUDERDALE",
+  "state": "FL",
   "industryGroup": "Other Technology",
   "entityType": "Corporation",
   "yearOfInc": null,
-  "dateOfFirstSale": "2025-12-17",
-  "totalOfferingAmount": 1500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 718815.0,
-  "investorCount": 20.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1792516/000179251626000004/"
- },
- {
-  "accessionNumber": "0000919574-26-008590",
-  "filedDate": "2026-12-23",
-  "issuerName": "Regime Labs Inc.",
-  "city": "DOVER",
-  "state": "DE",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
   "dateOfFirstSale": "2026-12-10",
-  "totalOfferingAmount": 18130000.0,
+  "totalOfferingAmount": 9900000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 10560000.0,
-  "investorCount": 10.0,
+  "totalAmountSold": 500000.0,
+  "investorCount": 1.0,
   "federalExemptions": [
-   "06b"
+   "06c"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167799/000091957426008590/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1905438/000121390026132990/"
  },
  {
-  "accessionNumber": "0000919574-26-008592",
-  "filedDate": "2026-12-23",
-  "issuerName": "Regime Labs Inc.",
-  "city": "DOVER",
-  "state": "DE",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
+  "accessionNumber": "0002157170-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "ESG 7888 State Street LLC",
+  "city": "MYSTIC",
+  "state": "CT",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 21000000.0,
+  "dateOfFirstSale": "2026-12-16",
+  "totalOfferingAmount": 1300000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 3385000.0,
-  "investorCount": 5.0,
+  "totalAmountSold": 1300000.0,
+  "investorCount": 9.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167799/000091957426008592/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2157170/000215717026000001/"
  },
  {
-  "accessionNumber": "0002006949-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "S4 Sports & Entertainment, Inc.",
-  "city": "NEW YORK",
-  "state": "NY",
-  "industryGroup": "Other",
+  "accessionNumber": "0001995349-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "Enthos Circular Feed Technologies, Inc.",
+  "city": "Bucaramanga",
+  "state": "F8",
+  "industryGroup": "Manufacturing",
   "entityType": "Corporation",
-  "yearOfInc": "2023",
-  "dateOfFirstSale": "2026-12-22",
-  "totalOfferingAmount": 29999919.0,
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-10",
+  "totalOfferingAmount": 750000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 20925168.0,
-  "investorCount": 30.0,
+  "totalAmountSold": 250000.0,
+  "investorCount": 1.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2006949/000200694926000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1995349/000199534926000005/"
  },
  {
-  "accessionNumber": "0002171668-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "SP Logistics South RT, LLC",
+  "accessionNumber": "0002142110-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "Equinix AMER Hyperscale 3 REIT LLC",
+  "city": "REDWOOD CITY",
+  "state": "CA",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2026-12-17",
+  "totalOfferingAmount": 625000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 625000.0,
+  "investorCount": 126.0,
+  "federalExemptions": [
+   "06b",
+   "3C",
+   "3C.7"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2142110/000214211026000003/"
+ },
+ {
+  "accessionNumber": "0002100793-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "FMG Records, Inc.",
   "city": "Los Angeles",
   "state": "CA",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-18",
-  "totalOfferingAmount": 250000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 78000.0,
-  "investorCount": 39.0,
-  "federalExemptions": [
-   "06b",
-   "3C.7",
-   "3C"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171668/000217166826000001/"
- },
- {
-  "accessionNumber": "0002171424-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Seniors Housing Debt Fund DI BC REIT LLC",
-  "city": "Toledo",
-  "state": "OH",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-18",
-  "totalOfferingAmount": 500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 216000.0,
-  "investorCount": 54.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171424/000217142426000001/"
- },
- {
-  "accessionNumber": "0002171700-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Springphy AI, Inc.",
-  "city": "ORANGE",
-  "state": "CT",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-10",
-  "totalOfferingAmount": 5000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 200000.0,
-  "investorCount": 5.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171700/000217170026000001/"
- },
- {
-  "accessionNumber": "0001896805-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Structural Elements Holdings, LLC",
-  "city": "HAGERSTOWN",
-  "state": "MD",
-  "industryGroup": "Other Health Care",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": null,
-  "totalOfferingAmount": 4493938.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 0.0,
-  "investorCount": 0.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1896805/000189680526000001/"
- },
- {
-  "accessionNumber": "0002168911-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "SubRanker Corp",
-  "city": "LACOMBE",
-  "state": "LA",
-  "industryGroup": "Other Technology",
+  "industryGroup": "Business Services",
   "entityType": "Corporation",
   "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-20",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 50000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2168911/000216891126000001/"
- },
- {
-  "accessionNumber": "0002170409-26-000002",
-  "filedDate": "2026-12-23",
-  "issuerName": "T5 Master REIT II-B, LLC",
-  "city": "ATLANTA",
-  "state": "GA",
-  "industryGroup": "REITS and Finance",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-18",
-  "totalOfferingAmount": 125000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 39000.0,
-  "investorCount": 39.0,
-  "federalExemptions": [
-   "06b",
-   "3C.7",
-   "3C"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170409/000217040926000002/"
- },
- {
-  "accessionNumber": "0001679315-26-000003",
-  "filedDate": "2026-12-23",
-  "issuerName": "TEAMWORKS INNOVATIONS, INC.",
-  "city": "DURHAM",
-  "state": "NC",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-02-19",
-  "totalOfferingAmount": 75844107.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 75844107.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679315/000167931526000003/"
- },
- {
-  "accessionNumber": "0001679315-26-000004",
-  "filedDate": "2026-12-23",
-  "issuerName": "TEAMWORKS INNOVATIONS, INC.",
-  "city": "DURHAM",
-  "state": "NC",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-08-10",
-  "totalOfferingAmount": 199999997.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 199999997.0,
-  "investorCount": 2.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679315/000167931526000004/"
- },
- {
-  "accessionNumber": "0002171782-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Thetic, Inc.",
-  "city": "WARMINSTER",
-  "state": "PA",
-  "industryGroup": "Retailing",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-12",
-  "totalOfferingAmount": 500000.0,
+  "dateOfFirstSale": "2026-12-15",
+  "totalOfferingAmount": 100000.0,
   "offeringIndefinite": false,
   "totalAmountSold": 75000.0,
   "investorCount": 2.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171782/000217178226000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/"
  },
  {
-  "accessionNumber": "0002171273-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Total Goodnight Partners",
-  "city": "TULSA",
-  "state": "OK",
-  "industryGroup": "Oil and Gas",
-  "entityType": "General Partnership",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-07",
-  "totalOfferingAmount": 600000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 425000.0,
-  "investorCount": 16.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171273/000217127326000001/"
- },
- {
-  "accessionNumber": "0001932687-26-000007",
-  "filedDate": "2026-12-23",
-  "issuerName": "Tribexa Inc.",
-  "city": "LEWES",
-  "state": "DE",
+  "accessionNumber": "0002052932-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "FS2 Business, Inc.",
+  "city": "SAINT LOUIS",
+  "state": "MO",
   "industryGroup": "Other Technology",
   "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-10",
-  "totalOfferingAmount": 2000000.0,
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 10000000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 200000.0,
-  "investorCount": 2.0,
+  "totalAmountSold": 7849997.0,
+  "investorCount": 5.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1932687/000193268726000007/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2052932/000205293226000001/"
  },
  {
-  "accessionNumber": "0001104659-26-140508",
-  "filedDate": "2026-12-23",
-  "issuerName": "VECTORMAX Corp",
-  "city": "LINDENHURST",
-  "state": "NY",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-22",
-  "totalOfferingAmount": 15000000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 7500.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1136418/000110465926140508/"
- },
- {
-  "accessionNumber": "0002170185-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "VectLoad Inc.",
-  "city": "Jersey City",
-  "state": "NJ",
-  "industryGroup": "Other",
-  "entityType": "Corporation",
+  "accessionNumber": "0002170879-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "GID Industrial VFII Partners REIT LLC",
+  "city": "Dallas",
+  "state": "TX",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
   "dateOfFirstSale": "2026-12-18",
-  "totalOfferingAmount": 400000.0,
+  "totalOfferingAmount": 125000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 200000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170185/000217018526000001/"
- },
- {
-  "accessionNumber": "0002167446-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "WaterScore, Inc.",
-  "city": "CRAIG",
-  "state": "CO",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 2500000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 300000.0,
-  "investorCount": 4.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167446/000216744626000001/"
- },
- {
-  "accessionNumber": "0002171946-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Wise Sovereign Technologies LLC",
-  "city": "LONGVIEW",
-  "state": "TX",
-  "industryGroup": "Other Technology",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-04",
-  "totalOfferingAmount": 200000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 80000.0,
-  "investorCount": 8.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171946/000217194626000001/"
- },
- {
-  "accessionNumber": "0002171745-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Woodland Park Commercial Holdings, LLC",
-  "city": "CHESTERFIELD",
-  "state": "MO",
-  "industryGroup": "Other Real Estate",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 1860000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 1060000.0,
-  "investorCount": 8.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171745/000217174526000001/"
- },
- {
-  "accessionNumber": "0001213900-26-132221",
-  "filedDate": "2026-12-23",
-  "issuerName": "Xero Allied Business Advantage LLC",
-  "city": "WILLOW PARK",
-  "state": "TX",
-  "industryGroup": "Other Banking and Financial Services",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 13250000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 1000000.0,
-  "investorCount": 1.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2116046/000121390026132221/"
- },
- {
-  "accessionNumber": "0002168988-26-000001",
-  "filedDate": "2026-12-23",
-  "issuerName": "Yong Partners Fund I, LLC",
-  "city": "ROWLAND HEIGHTS",
-  "state": "CA",
-  "industryGroup": "Investing",
-  "entityType": "Limited Liability Company",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-09",
-  "totalOfferingAmount": null,
-  "offeringIndefinite": true,
-  "totalAmountSold": 499500.0,
-  "investorCount": 4.0,
+  "totalAmountSold": 79000.0,
+  "investorCount": 79.0,
   "federalExemptions": [
    "06b",
+   "3C.7",
+   "3C"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170879/000217087926000001/"
+ },
+ {
+  "accessionNumber": "0002171435-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Gaingels YC F26 LLC",
+  "city": "BURLINGTON",
+  "state": "VT",
+  "industryGroup": "Other",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-10",
+  "totalOfferingAmount": 1000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 535000.0,
+  "investorCount": 15.0,
+  "federalExemptions": [
    "3C",
    "3C.1"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2168988/000216898826000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171435/000217143526000001/"
  },
  {
-  "accessionNumber": "0001231919-26-001776",
-  "filedDate": "2026-12-23",
-  "issuerName": "Zenflow, Inc.",
-  "city": "SOUTH SAN FRANCISCO",
-  "state": "CA",
-  "industryGroup": "Other Health Care",
-  "entityType": "Corporation",
-  "yearOfInc": null,
-  "dateOfFirstSale": "2026-08-10",
-  "totalOfferingAmount": 35011668.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 28727472.0,
-  "investorCount": 19.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1718715/000123191926001776/"
- },
- {
-  "accessionNumber": "0002123962-26-000002",
-  "filedDate": "2026-12-23",
-  "issuerName": "Zernike Precision Optics Inc.",
-  "city": "RUSSIAVILLE",
-  "state": "IN",
-  "industryGroup": "Other Technology",
-  "entityType": "Corporation",
-  "yearOfInc": "2025",
-  "dateOfFirstSale": "2026-12-11",
-  "totalOfferingAmount": 428000.0,
-  "offeringIndefinite": false,
-  "totalAmountSold": 378000.0,
-  "investorCount": 3.0,
-  "federalExemptions": [
-   "06b"
-  ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2123962/000212396226000002/"
- },
- {
-  "accessionNumber": "0002170568-26-000001",
-  "filedDate": "2026-12-22",
-  "issuerName": "1860 LLC",
-  "city": "OAKLAND",
-  "state": "CA",
-  "industryGroup": "Residential",
+  "accessionNumber": "0002171767-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Graham Airport Partners, LLC",
+  "city": "BIRMINGHAM",
+  "state": "AL",
+  "industryGroup": "Commercial",
   "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
   "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 1025000.0,
+  "totalOfferingAmount": 3966412.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 650000.0,
-  "investorCount": 8.0,
+  "totalAmountSold": 3966412.0,
+  "investorCount": 11.0,
   "federalExemptions": [
-   "06c"
+   "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170568/000217056826000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171767/000217176726000001/"
  },
  {
-  "accessionNumber": "0002171307-26-000001",
-  "filedDate": "2026-12-22",
-  "issuerName": "60 Athens, LLC",
+  "accessionNumber": "0000797564-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "HST Global, Inc.",
+  "city": "VIRGINIA BEACH",
+  "state": "VA",
+  "industryGroup": "Biotechnology",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2025-10-31",
+  "totalOfferingAmount": 500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 500000.0,
+  "investorCount": 18.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/797564/000079756426000001/"
+ },
+ {
+  "accessionNumber": "0000797564-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "HST Global, Inc.",
+  "city": "VIRGINIA BEACH",
+  "state": "VA",
+  "industryGroup": "Biotechnology",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-07-23",
+  "totalOfferingAmount": 567423.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 567423.0,
+  "investorCount": 26.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/797564/000079756426000002/"
+ },
+ {
+  "accessionNumber": "0002092186-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "HUNDY Fruit Corp",
+  "city": "Austin",
+  "state": "TX",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 2500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 909920.0,
+  "investorCount": 4.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2092186/000209218626000001/"
+ },
+ {
+  "accessionNumber": "0002171358-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "HVP VI Co-Investor 2 REIT LLC",
+  "city": "CHICAGO",
+  "state": "IL",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-17",
+  "totalOfferingAmount": 125000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 125000.0,
+  "investorCount": 125.0,
+  "federalExemptions": [
+   "06b",
+   "3C",
+   "3C.5",
+   "3C.7"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171358/000217135826000005/"
+ },
+ {
+  "accessionNumber": "0002171958-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "HW SC Fund III, LP",
+  "city": "SAN ANTONIO",
+  "state": "TX",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Partnership",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-11",
+  "totalOfferingAmount": 119996956.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 119996956.0,
+  "investorCount": 175.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171958/000217195826000001/"
+ },
+ {
+  "accessionNumber": "0002171958-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "HW SC Fund III, LP",
+  "city": "SAN ANTONIO",
+  "state": "TX",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Partnership",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": null,
+  "offeringIndefinite": true,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171958/000217195826000002/"
+ },
+ {
+  "accessionNumber": "0002170580-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Heritable, Inc.",
+  "city": "DOVER",
+  "state": "DE",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-21",
+  "totalOfferingAmount": 31000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 31000.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170580/000217058026000001/"
+ },
+ {
+  "accessionNumber": "0002171972-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "IH Myrtle Beach Hospitality, LLC",
+  "city": "GULF BREEZE",
+  "state": "FL",
+  "industryGroup": "Lodging and Conventions",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2022",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 50200000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171972/000217197226000003/"
+ },
+ {
+  "accessionNumber": "0001683168-26-009783",
+  "filedDate": "2026-12-28",
+  "issuerName": "IVe, Inc.",
+  "city": "STUDIO CITY",
+  "state": "CA",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-01",
+  "totalOfferingAmount": 4690.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 350.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170848/000168316826009783/"
+ },
+ {
+  "accessionNumber": "0002172175-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Imaginate Games Inc.",
+  "city": "BROOKLYN",
+  "state": "NY",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-15",
+  "totalOfferingAmount": 150000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 100000.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172175/000217217526000001/"
+ },
+ {
+  "accessionNumber": "0002168794-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Infercloud, Inc.",
+  "city": "SAN JOSE",
+  "state": "CA",
+  "industryGroup": "Other Technology",
+  "entityType": "Corporation",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2026-12-11",
+  "totalOfferingAmount": 6344065.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 6344065.0,
+  "investorCount": 26.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2168794/000216879426000001/"
+ },
+ {
+  "accessionNumber": "0002171942-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "KKR REPA IV Master REIT LLC",
+  "city": "NEW YORK",
+  "state": "NY",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 125000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06b",
+   "3C",
+   "3C.7"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171942/000217194226000001/"
+ },
+ {
+  "accessionNumber": "0001880273-26-000002",
+  "filedDate": "2026-12-28",
+  "issuerName": "KM Blocker Corp.",
+  "city": "DALLAS",
+  "state": "TX",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-09",
+  "totalOfferingAmount": null,
+  "offeringIndefinite": true,
+  "totalAmountSold": 5090257.0,
+  "investorCount": 7.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1880273/000188027326000002/"
+ },
+ {
+  "accessionNumber": "0002172081-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Kavera GP Fund I, LLC",
   "city": "NASHVILLE",
   "state": "TN",
   "industryGroup": "Commercial",
   "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-14",
-  "totalOfferingAmount": 1225000.0,
+  "dateOfFirstSale": "2026-12-10",
+  "totalOfferingAmount": 1575000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 1225000.0,
-  "investorCount": 18.0,
+  "totalAmountSold": 1575000.0,
+  "investorCount": 4.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171307/000217130726000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172081/000217208126000001/"
  },
  {
-  "accessionNumber": "0002167666-26-000001",
-  "filedDate": "2026-12-22",
-  "issuerName": "AMSC Co-Investor, LLC",
-  "city": "GREENWICH",
-  "state": "CT",
+  "accessionNumber": "0001950653-26-000004",
+  "filedDate": "2026-12-28",
+  "issuerName": "LEEO Inc.",
+  "city": "RENO",
+  "state": "NV",
+  "industryGroup": "Insurance",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-10-29",
+  "totalOfferingAmount": 9000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 8000519.0,
+  "investorCount": 12.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1950653/000195065326000004/"
+ },
+ {
+  "accessionNumber": "0002006254-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "LODGE AT AMES POND LLC",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2006254/000200625426000003/"
+ },
+ {
+  "accessionNumber": "0002078751-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Local Hero Holdings, Inc.",
+  "city": "BOULDER",
+  "state": "CO",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": "2025",
+  "dateOfFirstSale": "2026-12-10",
+  "totalOfferingAmount": 2000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 904265.0,
+  "investorCount": 3.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2078751/000207875126000001/"
+ },
+ {
+  "accessionNumber": "0002170754-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "MOTHERBEAN, Inc.",
+  "city": "LOS ANGELES",
+  "state": "CA",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 250000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 25000.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170754/000217075426000001/"
+ },
+ {
+  "accessionNumber": "0002166549-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare Lake Jackson, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2018-05-07",
+  "totalOfferingAmount": 4000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 3375000.0,
+  "investorCount": 25.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166549/000216654926000001/"
+ },
+ {
+  "accessionNumber": "0002166544-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare MOB, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2021-04-01",
+  "totalOfferingAmount": 5000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 4212500.0,
+  "investorCount": 43.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166544/000216654426000001/"
+ },
+ {
+  "accessionNumber": "0002166547-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare Mableton, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2022",
+  "dateOfFirstSale": "2022-08-31",
+  "totalOfferingAmount": 4000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 3985000.0,
+  "investorCount": 35.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166547/000216654726000001/"
+ },
+ {
+  "accessionNumber": "0002166546-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare Maitland, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2024-11-14",
+  "totalOfferingAmount": 3500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 3482500.0,
+  "investorCount": 22.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166546/000216654626000001/"
+ },
+ {
+  "accessionNumber": "0002170095-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare Mars Hill, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2022-02-07",
+  "totalOfferingAmount": 3560000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 3560000.0,
+  "investorCount": 24.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2170095/000217009526000001/"
+ },
+ {
+  "accessionNumber": "0002166545-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare Mill Creek, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2020-08-26",
+  "totalOfferingAmount": 4500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 4075000.0,
+  "investorCount": 24.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166545/000216654526000001/"
+ },
+ {
+  "accessionNumber": "0002166543-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Mainstay Healthcare National Pike, LLC",
+  "city": "AUBURNDALE",
+  "state": "FL",
+  "industryGroup": "Manufacturing",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2024-02-26",
+  "totalOfferingAmount": 3225000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 3225000.0,
+  "investorCount": 19.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166543/000216654326000001/"
+ },
+ {
+  "accessionNumber": "0001729104-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "Management Co Services, Inc.",
+  "city": "HIGHLANDS RANCH",
+  "state": "CO",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 62500.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 58000.0,
+  "investorCount": 116.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1729104/000172910426000003/"
+ },
+ {
+  "accessionNumber": "0001816808-26-000003",
+  "filedDate": "2026-12-28",
+  "issuerName": "Moov Financial, Inc.",
+  "city": "CEDAR FALLS",
+  "state": "IA",
+  "industryGroup": "Other Banking and Financial Services",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-14",
+  "totalOfferingAmount": 20000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 8670000.0,
+  "investorCount": 3.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1816808/000181680826000003/"
+ },
+ {
+  "accessionNumber": "0001644516-26-000020",
+  "filedDate": "2026-12-28",
+  "issuerName": "Munee M & A, Inc.",
+  "city": "NEW YORK",
+  "state": "NY",
+  "industryGroup": "Investment Banking",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 3500000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1644516/000164451626000020/"
+ },
+ {
+  "accessionNumber": "0001644516-26-000022",
+  "filedDate": "2026-12-28",
+  "issuerName": "Munee M & A, Inc.",
+  "city": "NEW YORK",
+  "state": "NY",
+  "industryGroup": "REITS and Finance",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 40000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 0.0,
+  "investorCount": 0.0,
+  "federalExemptions": [
+   "06c"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1644516/000164451626000022/"
+ },
+ {
+  "accessionNumber": "0002172154-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "NV Fund 1 LLC",
+  "city": "LAS VEGAS",
+  "state": "NV",
   "industryGroup": "Other Real Estate",
   "entityType": "Limited Liability Company",
   "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-07",
-  "totalOfferingAmount": 9135000.0,
+  "dateOfFirstSale": "2026-12-09",
+  "totalOfferingAmount": 8050000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 9135000.0,
-  "investorCount": 18.0,
+  "totalAmountSold": 8050000.0,
+  "investorCount": 38.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2167666/000216766626000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172154/000217215426000001/"
  },
  {
-  "accessionNumber": "0001912590-26-000003",
-  "filedDate": "2026-12-22",
-  "issuerName": "ASPi Solutions, Inc.",
-  "city": "AMES",
-  "state": "IA",
+  "accessionNumber": "0001837807-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Nanodropper, Inc.",
+  "city": "ROCHESTER",
+  "state": "MN",
   "industryGroup": "Other Technology",
   "entityType": "Corporation",
   "yearOfInc": null,
-  "dateOfFirstSale": "2026-12-02",
-  "totalOfferingAmount": 3000100.0,
+  "dateOfFirstSale": "2026-12-11",
+  "totalOfferingAmount": 9851834.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 2900022.0,
-  "investorCount": 14.0,
+  "totalAmountSold": 5419834.0,
+  "investorCount": 48.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1912590/000191259026000003/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1837807/000183780726000001/"
  },
  {
-  "accessionNumber": "0002171246-26-000001",
-  "filedDate": "2026-12-22",
-  "issuerName": "Abscopex Inc.",
-  "city": "CONNELLS POINT",
-  "state": "C3",
-  "industryGroup": "Biotechnology",
-  "entityType": "Corporation",
-  "yearOfInc": "2026",
-  "dateOfFirstSale": "2026-12-08",
-  "totalOfferingAmount": 5349993.0,
+  "accessionNumber": "0002166399-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Nightware Interactive LLC",
+  "city": "GURNEE",
+  "state": "IL",
+  "industryGroup": "Other Technology",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2024",
+  "dateOfFirstSale": "2025-12-01",
+  "totalOfferingAmount": 55000.0,
   "offeringIndefinite": false,
-  "totalAmountSold": 5349993.0,
+  "totalAmountSold": 55000.0,
+  "investorCount": 2.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2166399/000216639926000001/"
+ },
+ {
+  "accessionNumber": "0002171860-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "Orecap Invest Corp.",
+  "city": "TORONTO",
+  "state": "A6",
+  "industryGroup": "Investing",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-21",
+  "totalOfferingAmount": 1912625.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 1912625.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171860/000217186026000001/"
+ },
+ {
+  "accessionNumber": "0002172171-26-000001",
+  "filedDate": "2026-12-28",
+  "issuerName": "PC HWY 20-26 LLC",
+  "city": "BOISE",
+  "state": "ID",
+  "industryGroup": "Commercial",
+  "entityType": "Limited Liability Company",
+  "yearOfInc": "2026",
+  "dateOfFirstSale": null,
+  "totalOfferingAmount": 491150.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 491150.0,
   "investorCount": 6.0,
   "federalExemptions": [
    "06b"
   ],
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2171246/000217124626000001/"
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2172171/000217217126000001/"
+ },
+ {
+  "accessionNumber": "0001948432-26-000005",
+  "filedDate": "2026-12-28",
+  "issuerName": "PCG-Designer, Inc.",
+  "city": "LOS GATOS",
+  "state": "CA",
+  "industryGroup": "Other",
+  "entityType": "Corporation",
+  "yearOfInc": null,
+  "dateOfFirstSale": "2026-12-23",
+  "totalOfferingAmount": 3000000.0,
+  "offeringIndefinite": false,
+  "totalAmountSold": 71389.0,
+  "investorCount": 1.0,
+  "federalExemptions": [
+   "06b"
+  ],
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1948432/000194843226000005/"
  }
 ]
